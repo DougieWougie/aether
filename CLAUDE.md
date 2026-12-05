@@ -45,7 +45,7 @@ Aether is licensed under the **GNU General Public License v3.0 or later** (see [
 ## Tech Stack & Libraries
 
 - **Language:** Kotlin 2.1+ (Coroutines, Flow, `kotlinx.serialization`)
-- **Min SDK:** 29 (Android 10 — Scoped Storage baseline) | **Target SDK:** 36 (Android 16) | **Compile SDK:** 37 (required by current OkHttp 5.x / AndroidX releases)
+- **Min SDK:** 29 (Android 10 — Scoped Storage baseline) | **Target SDK:** 36 (Android 16) | **Compile SDK:** 37.2 (required by current OkHttp 5.x / AndroidX releases; Compose 1.13+ needs the 37.2 minor SDK)
 - **UI Framework:** Jetpack Compose with **Material 3 Expressive** (`androidx.compose.material3:material3:1.4.0-alpha+` / `1.5.0-alpha+`, `androidx.graphics:graphics-shapes`)
 - **DI:** Hilt (`com.google.dagger.hilt.android`)
 - **Networking:** `OkHttp3` (HTTP/2, custom WebDAV verbs, streaming `RequestBody`/`ResponseBody`)

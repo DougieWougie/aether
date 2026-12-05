@@ -79,7 +79,7 @@ Every significant decision is written up in [`docs/adr`](docs/adr/README.md).
 
 ## Building
 
-You need JDK 17 and the Android SDK (compile SDK 37). Create a `local.properties` pointing at the SDK if Android
+You need JDK 17 and the Android SDK (compile SDK 37.2). Create a `local.properties` pointing at the SDK if Android
 Studio hasn't already (`sdk.dir=/path/to/Android/Sdk`).
 
 ```bash

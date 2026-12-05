@@ -20,7 +20,12 @@ fun signingValue(key: String, env: String): String? = keystoreProperties.getProp
 
 android {
     namespace = "com.aether.nextcloud"
-    compileSdk = 37
+    // Compose 1.13+ / material3 1.6+ require compiling against the 37.2 minor SDK.
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "com.aether.nextcloud"
